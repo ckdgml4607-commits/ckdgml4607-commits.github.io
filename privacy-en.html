@@ -22,19 +22,34 @@
 <p>Clearing the app&#x27;s data in Android settings permanently deletes local records and consent information. It does not delete Google Play purchase history.</p>
 <h2>3. Optional features and consent</h2>
 <p>In versions with rewarded ads, we request an ad only when you choose to watch one. Accepting the Terms does not replace separate consent required for ad data processing. Where the law requires consent to process personal data of players under 14, consent from their legal representative must be obtained and verified. In supported versions we check Google Play purchase history only on request.</p>
-<h2>4. Local storage and recovery</h2>
-<p>We do not create game accounts or send progress to a server. Local recovery copies protect against save errors but cannot guarantee recovery after uninstalling or losing your device.</p>
+<aside><p>These features apply only to connected editions. The offline edition does not send game data to Firebase.</p></aside>
+<h2>4. Anonymous ranking authentication</h2>
+<p>Anonymous Firebase Authentication starts only when you open rankings. Firebase and App Check may process your IP address and app and device integrity information for authentication and abuse prevention. We do not back up game progress on a server.</p>
+<h2>Leaderboard publication and retention</h2>
+<p>After you confirm your first post, Cloud Firestore stores your nickname, power, highest world cleared and update time. Other players see your nickname with a numeric tag, rank and scores. Ranking users can also access the update time and full document ID, a SHA-256 hash of the anonymous ID. Records remain outside the top 10. Reinstalling may create a new ID.</p>
+<h2>Reporting and blocking</h2>
+<p>We store the report reason, both hashed IDs and the report time for review. Blocks remain on this device until you unblock a player or remove the app or its data. Blocking does not delete server records.</p>
+<h2>Optional crash reporting</h2>
+<p>Crash reporting is off by default. Opting in at first launch or in Settings enables it for this and future sessions. Firebase Crashlytics receives installation identifiers, device and app information and crash logs for stability. Turning it off in Settings may take effect on restart and does not delete submitted reports.</p>
+<h2>Optional gameplay analytics</h2>
+<p>Gameplay analytics is off by default. With your consent at launch or in Settings, Google Analytics for Firebase processes an app instance ID, app and device details, sessions, engagement time, approximate location derived from IP, tutorial battle completion, world starts, clears and defeats, stage numbers and ad rewards to improve the game. We do not include nicknames or save files in analytics events. Analytics advertising ID collection and ad personalization are disabled. You can play without consenting. Turning it off in Settings stops future collection but does not erase data already sent.</p>
+<h2>Retention and deletion</h2>
+<p>Game progress stays on the device until the app or its data is removed. Rankings are kept for 180 days after the last update. We request deletion of the linked anonymous account when removing a ranking. Reports and support emails including attachments are kept for 90 days after each case closes. Unneeded records are securely erased without delay on expiry or when their purpose ends. Records required by law are kept separately for the required period.</p>
+<h2>Google service retention</h2>
+<p>The Analytics retention target for event and user data is two months. Standard aggregate reports are excluded. Crashlytics starts deleting crash traces and associated identifiers after 90 days. Firebase may take up to 180 days after a deletion request to erase authentication account data including backups. Google AdMob retention policies apply to ad data.</p>
 <h2>5. Connected ads and purchases</h2>
 <p>If you choose to watch an ad, Google AdMob may process your IP address, device identifiers, ad interactions and diagnostics to serve ads, analyze errors and prevent fraud. Purchase checks verify Google Play products and purchase status. Ad Skip purchases are currently unavailable.</p>
 <p>If you opt in to an ad in an ad-enabled edition, the Google Mobile Ads SDK may collect and share your IP address (which can indicate approximate location), app launches, taps, video views, crash and performance diagnostics, and device identifiers for ad delivery, analytics and fraud prevention. Clearing local saves does not delete information processed by Google. <a href="https://policies.google.com/technologies/partner-sites?hl=en">Google</a></p>
 <h2>6. Website and email support</h2>
 <p>The site has no sign-up form, ads or visitor analytics of our own. Our host, GitHub Pages, logs and stores visitor IP addresses for security. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a></p>
-<p>We use Gmail to process your reply address, message and attachments to answer and resolve your inquiry. We delete them promptly when that purpose ends, except for records we must retain by law for the required period. Do not send identity documents or payment information.</p>
+<p>We process contact details, messages and attachments to respond and follow up. We use Gmail for email.</p>
 <h2>7. Your rights</h2>
 <p>Players and their legal representatives may contact the operator to request access, correction, deletion, restriction of processing or withdrawal of consent. Do not send passwords or verification codes.</p>
 <h2>8. Privacy contact and updates</h2>
 <p>Use the email below to exercise your rights or report a privacy concern. We will post changes and their effective dates on this page.</p>
-<aside><strong>Contact · Mongbari</strong><p><a href="mailto:ch4607.lee@gmail.com">ch4607.lee@gmail.com</a></p></aside>
+<h2>Operator and support</h2>
+<p>Operator 태성건기 · Representative 이상근 · Business No. 312-11-43136 · 1F, 1274 Anseongmatchum-daero, Anseong-si, Gyeonggi-do, Republic of Korea. Privacy and support contact 이창희 · <a href="tel:+821025604607">+82 10 2560 4607</a> · <a href="mailto:ch4607.lee@gmail.com">ch4607.lee@gmail.com</a></p>
+<p><a href="delete.html#en">Request data deletion</a></p>
 <small>com.nyang.adventure.godotfinal</small>
 </main>
 <footer><a href="index.html">Mongbari</a><a href="terms-en.html">Terms of Use</a></footer>
